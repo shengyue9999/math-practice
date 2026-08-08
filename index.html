@@ -1018,7 +1018,6 @@ function renderQuestionCard() {
       <span class="pill gold">第 ${num} / ${currentProblems.length} 题</span>
       <span style="font-size:13px;color:var(--muted)">${q.score}分${q.type === 'open' ? '，自行对照' : ''}</span>
     </div>
-    <h2 class="question-title">${num}. ${truncateTitle(q)}</h2>
     <div class="question-body">${renderQuestionText(q)}</div>
     ${renderAnswerArea(q, num)}
     ${renderFeedback(q, num)}
@@ -1033,10 +1032,6 @@ function renderQuestionCard() {
   document.getElementById('nextBtn').addEventListener('click', () => { if (quizCurrent < currentProblems.length - 1) navigateTo(quizCurrent + 1); });
 }
 
-function truncateTitle(q) {
-  const text = stripHtml(q.question);
-  return text.length > 60 ? text.slice(0, 60) + '...' : text;
-}
 
 function renderAnswerArea(q, num) {
   if (q.type === 'choice') return renderChoiceArea(q, num);

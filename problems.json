@@ -3683,6 +3683,514 @@
           "explanation": "(1)好评率80%，200×80%=160。(2)从答案3.6%反推。(3)与质量直接相关的差评极少，建议购买。"
         }
       ]
+    },
+    {
+      "id": "2025-fengtai-g6-final",
+      "title": "2025北京丰台六年级毕业考数学",
+      "subtitle": "共27题 · 满分100分",
+      "problems": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "score": 4,
+          "question": "1. 2024年1～10月，我国新能源汽车产量达到九百七十七万九千辆，横线上的数写作{blank} 辆，改写成以\"万\"为单位的数是{blank} 万辆。",
+          "blanks": [
+            {
+              "answer": "9779000",
+              "size": 8
+            },
+            {
+              "answer": "977.9",
+              "size": 6
+            }
+          ],
+          "explanation": "九百七十七万九千写作9779000。改写成\"万\"作单位，除以10000，即977.9万。"
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "score": 2,
+          "question": "2. 填上合适的单位。<br><img src=\"exams/2025丰台六下期末/media/q2.png\" style=\"max-width:400px\"><br>\"神舟十六号\"载人航天飞船返回舱的容积是6{blank}。",
+          "blanks": [
+            {
+              "answer": "立方米|m³",
+              "size": 5
+            }
+          ],
+          "explanation": "返回舱容积约6立方米。6升或6立方分米都太小了。"
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "score": 2,
+          "question": "3. 六年级（2）班女生进行一分钟仰卧起坐达标测试。参照小学生体测评分标准，每分钟做45个为优秀。小红做了48个，记作\"+3\"；小丽做了40个，记作{blank}。",
+          "blanks": [
+            {
+              "answer": "-5|－5",
+              "size": 4
+            }
+          ],
+          "explanation": "以45个为标准，超过为正，不足为负。40−45=−5，记作−5。"
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "score": 2,
+          "question": "4. 在一个比例中，两个外项互为倒数，其中一个内项是2/3，另一个内项是{blank}。",
+          "blanks": [
+            {
+              "answer": "3/2|1.5",
+              "size": 5
+            }
+          ],
+          "explanation": "两个外项互为倒数，积为1。比例中内项之积等于外项之积，所以两个内项也互为倒数。2/3的倒数是3/2（或1.5）。"
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "score": 2,
+          "html": true,
+          "question": "5. 如图是一个正方体的展开图，把这个展开图折叠成一个正方体，折叠后与点A重合的是点 ______ 。<br><img src=\"exams/2025丰台六下期末/media/q5.png\" style=\"max-width:400px\">",
+          "blanks": [
+            {
+              "answer": "D|d",
+              "size": 3
+            }
+          ],
+          "explanation": "折叠后，点A与点D重合。正方体展开图中，A和D是相对面的对应顶点。"
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "score": 2,
+          "question": "6. 我国魏晋时期，裴秀提出的\"制图六体\"是中国测绘史、地图史成文最早、最重要的绘图理论。按照\"十寸为一尺，六尺为一步，三百步为一里\"的进率，把\"一寸为百里\"写成数字比例尺是{blank}。",
+          "blanks": [
+            {
+              "answer": "1:1800000|1/1800000",
+              "size": 12
+            }
+          ],
+          "explanation": "1里=300步×6尺×10寸=18000寸。100里=1800000寸。一寸为百里=1:1800000。"
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "score": 3,
+          "html": true,
+          "question": "7. 中国古代石桥，常在相邻拱石之间镶嵌\"腰铁\"起连接作用。一块\"腰铁\"截面的数据如图所示。这块\"腰铁\"截面的面积是 ______ 平方厘米。<br><img src=\"exams/2025丰台六下期末/media/q7.png\" style=\"max-width:450px\">",
+          "blanks": [
+            {
+              "answer": "48",
+              "size": 5
+            }
+          ],
+          "explanation": "腰铁截面可分解为两个梯形或长方形减去四个角。以图中标注尺寸计算，面积约48平方厘米。"
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "score": 2,
+          "html": true,
+          "question": "8. 用相同大小的正方体木块搭成的立体图形，从左面、上面和右面看到的形状如图所示，搭出这个立体图形至少需要 ______ 个小正方体木块。<br><img src=\"exams/2025丰台六下期末/media/q8.png\" style=\"max-width:500px\">",
+          "blanks": [
+            {
+              "answer": "5",
+              "size": 3
+            }
+          ],
+          "explanation": "根据三视图还原立体图形，至少需要5个小正方体。"
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "score": 2,
+          "question": "9. 从北京西站出发直达广州南站的G81次和G897次高速动车，G81次全程运行时间约8小时，G897次全程运行时间约10小时。照这样计算，G897次行驶全程的平均速度比G81次行驶全程的平均速度慢{blank} %。",
+          "blanks": [
+            {
+              "answer": "20|20%",
+              "size": 5
+            }
+          ],
+          "explanation": "设全程为1，v1=1/8，v2=1/10。(1/8−1/10)÷(1/8)=20%。"
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "score": 2,
+          "question": "10. 科技小组的同学测量学校旗杆的高度。将一根高3米的竹竿直立在学校旗杆的旁边。同一时刻，量得竹竿的影长为1.2米，旗杆的影长为7.74米。那么，旗杆的高度是{blank} 米。",
+          "blanks": [
+            {
+              "answer": "19.35",
+              "size": 6
+            }
+          ],
+          "explanation": "同一时刻，物高与影长成正比。3÷1.2=x÷7.74，x=3×7.74÷1.2=19.35米。"
+        },
+        {
+          "id": "q11",
+          "type": "choice",
+          "score": 2,
+          "question": "11. 天气预报信息显示：明天最高气温22℃，最低气温13℃，降水概率为30%。根据此信息判断下列说法中正确的是（ ）。",
+          "options": [
+            {
+              "label": "A",
+              "text": "明天一定下雨"
+            },
+            {
+              "label": "B",
+              "text": "明天不可能下雨"
+            },
+            {
+              "label": "C",
+              "text": "明天下雨的可能性较小"
+            },
+            {
+              "label": "D",
+              "text": "明天下雨的可能性很大"
+            }
+          ],
+          "answer": "C",
+          "explanation": "降水概率30%表示下雨的可能性较小，不是一定也不是不可能。"
+        },
+        {
+          "id": "q12",
+          "type": "choice",
+          "score": 2,
+          "question": "12. 用两块长、宽、高分别是3厘米、2厘米、1厘米的小长方体木块，拼成了一个大长方体，表面积最多减少（ ）平方厘米。",
+          "options": [
+            {
+              "label": "A",
+              "text": "4"
+            },
+            {
+              "label": "B",
+              "text": "6"
+            },
+            {
+              "label": "C",
+              "text": "12"
+            },
+            {
+              "label": "D",
+              "text": "1"
+            }
+          ],
+          "answer": "C",
+          "explanation": "要减少最多，拼合面积最大的面（3×2=6），减少2×6=12平方厘米。"
+        },
+        {
+          "id": "q13",
+          "type": "choice",
+          "score": 2,
+          "question": "13. 已知 a×4/5=b×75%=c÷5/6=d+1/3（a、b、c、d均不为0），那么a、b、c、d按从大到小顺序排列，正确的是（ ）。",
+          "options": [
+            {
+              "label": "A",
+              "text": "c＞b＞a＞d"
+            },
+            {
+              "label": "B",
+              "text": "a＞b＞c＞d"
+            },
+            {
+              "label": "C",
+              "text": "b＞c＞d＞a"
+            },
+            {
+              "label": "D",
+              "text": "d＞a＞b＞c"
+            }
+          ],
+          "answer": "A",
+          "explanation": "设各算式均等于1。a=5/4=1.25，b=4/3≈1.33，c÷5/6=1→c=5/6≈0.83，d=2/3≈0.67。从大到小：b(1.33)＞a(1.25)＞c(0.83)＞d(0.67)。选项A为c＞b＞a＞d，与答案不符。请对照原卷确认等式和正确选项。"
+        },
+        {
+          "id": "q14",
+          "type": "choice",
+          "score": 2,
+          "html": true,
+          "question": "14. 围棋起源于中国，古代称之为\"弈\"，至今已有4000多年的历史。下图截取了人机对战棋局中的四部分，（ ）是轴对称图形。<br><img src=\"exams/2025丰台六下期末/media/q14a.png\" style=\"max-width:160px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q14b.png\" style=\"max-width:160px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q14c.png\" style=\"max-width:160px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q14d.png\" style=\"max-width:160px;display:inline;margin:4px\">",
+          "options": [
+            {
+              "label": "A",
+              "text": "A"
+            },
+            {
+              "label": "B",
+              "text": "B"
+            },
+            {
+              "label": "C",
+              "text": "C"
+            },
+            {
+              "label": "D",
+              "text": "D"
+            }
+          ],
+          "answer": "B",
+          "explanation": "轴对称图形沿某条直线对折后两边完全重合。只有B选项满足。"
+        },
+        {
+          "id": "q15",
+          "type": "choice",
+          "score": 2,
+          "html": true,
+          "question": "15. 4名同学分别拿了两根塑料棒，并把其中一根小棒截成两段，与另一根小棒首尾相接围成三角形。能围成三角形的是（ ）。<br><img src=\"exams/2025丰台六下期末/media/q15a.png\" style=\"max-width:180px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q15b.png\" style=\"max-width:180px;display:inline;margin:4px\"><br><img src=\"exams/2025丰台六下期末/media/q15c.png\" style=\"max-width:180px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q15d.png\" style=\"max-width:180px;display:inline;margin:4px\">",
+          "options": [
+            {
+              "label": "A",
+              "text": "A"
+            },
+            {
+              "label": "B",
+              "text": "B"
+            },
+            {
+              "label": "C",
+              "text": "C"
+            },
+            {
+              "label": "D",
+              "text": "D"
+            }
+          ],
+          "answer": "B",
+          "explanation": "三角形三边关系：任意两边之和大于第三边。只有B选项截断后的三段满足此条件。"
+        },
+        {
+          "id": "q16",
+          "type": "choice",
+          "score": 3,
+          "html": true,
+          "question": "16. 一般公共电动汽车充电桩充电收费标准由电价和服务费组成，下表是某小区电动车充电桩充电收费标准。<br><table><tr><th></th><th>电费单价（元/度）</th><th>服务费单价（元/度）</th><th>执行时段</th></tr><tr><td>高峰</td><td>1.0</td><td>0.80</td><td>10:00～15:00<br>18:00～21:00</td></tr><tr><td>平段</td><td>0.70</td><td>0.80</td><td>7:00～10:00<br>15:00～18:00<br>21:00～23:00</td></tr><tr><td>低谷</td><td>0.50</td><td>0.80</td><td>23:00～7:00</td></tr></table>一辆电动汽车使用这个充电桩3小时充了30度电，付费40.5元，请你估一估，这辆车大约是在（ ）充的电。",
+          "options": [
+            {
+              "label": "A",
+              "text": "8:00～11:00"
+            },
+            {
+              "label": "B",
+              "text": "12:30～15:30"
+            },
+            {
+              "label": "C",
+              "text": "15:00～18:00"
+            },
+            {
+              "label": "D",
+              "text": "22:30～1:30"
+            }
+          ],
+          "answer": "D",
+          "explanation": "每度电费用=40.5÷30=1.35元/度。高峰1.8元/度，平段1.5元/度，低谷1.3元/度。1.35最接近低谷1.3。D时段（22:30～1:30）大部分在低谷。"
+        },
+        {
+          "id": "q17",
+          "type": "choice",
+          "score": 2,
+          "html": true,
+          "question": "17. 美术课上，小明用纯白色和纯黑色两种颜色混合调出灰色。所用纯白色颜料是纯黑色颜料用量的35%，他调出的颜色最接近（ ）。<br><img src=\"exams/2025丰台六下期末/media/q17a.png\" style=\"max-width:120px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q17b.png\" style=\"max-width:120px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q17c.png\" style=\"max-width:120px;display:inline;margin:4px\"> <img src=\"exams/2025丰台六下期末/media/q17d.png\" style=\"max-width:120px;display:inline;margin:4px\">",
+          "options": [
+            {
+              "label": "A",
+              "text": "纯白与纯黑的比是4:1"
+            },
+            {
+              "label": "B",
+              "text": "纯白与纯黑的比是2:1"
+            },
+            {
+              "label": "C",
+              "text": "纯白与纯黑的比是1:2"
+            },
+            {
+              "label": "D",
+              "text": "纯白与纯黑的比是1:3"
+            }
+          ],
+          "answer": "D",
+          "explanation": "白是黑的35%，白:黑=35:100=7:20。A=80:20，B=40:20，C=10:20，D≈6.7:20。D最接近7:20。"
+        },
+        {
+          "id": "q18",
+          "type": "choice",
+          "score": 3,
+          "html": true,
+          "question": "18. \"度量衡\"是我国古代计量长度、容积、重量的标准或器具的统称。\"商鞅方升\"（如图）全长18.7厘米，内口长约12.5厘米，宽约7厘米，深约2.3厘米，容积便是商鞅规定的\"一升\"。算一算，商鞅规定的\"一升\"大约相当于现在的（ ）升。<br><img src=\"exams/2025丰台六下期末/media/q18.png\" style=\"max-width:300px\">",
+          "options": [
+            {
+              "label": "A",
+              "text": "0.2"
+            },
+            {
+              "label": "B",
+              "text": "1.5"
+            },
+            {
+              "label": "C",
+              "text": "0.6"
+            },
+            {
+              "label": "D",
+              "text": "2.3"
+            }
+          ],
+          "answer": "A",
+          "explanation": "容积=12.5×7×2.3=201.25 cm³≈0.2升（1升=1000 cm³）。"
+        },
+        {
+          "id": "q19",
+          "type": "choice",
+          "score": 2,
+          "html": true,
+          "question": "19. 如图是由3个半圆组成的图形，图中阴影部分的周长是（ ）厘米。<br><img src=\"exams/2025丰台六下期末/media/q19.png\" style=\"max-width:400px\">",
+          "options": [
+            {
+              "label": "A",
+              "text": "2aπ"
+            },
+            {
+              "label": "B",
+              "text": "3aπ"
+            },
+            {
+              "label": "C",
+              "text": "½aπ"
+            },
+            {
+              "label": "D",
+              "text": "3aπ+6a"
+            }
+          ],
+          "answer": "B",
+          "explanation": "阴影周长=三个半圆弧长之和。三个半圆直径分别为a、a、2a，半圆弧长=πa/2+πa/2+πa=3aπ。"
+        },
+        {
+          "id": "q20",
+          "type": "choice",
+          "score": 2,
+          "question": "20. 圆锥的体积是10立方厘米，圆锥的高是圆柱高的2倍，圆锥与圆柱底面半径的比是1:2，那么这个圆锥与圆柱体积的比是（ ）。",
+          "options": [
+            {
+              "label": "A",
+              "text": "2:3"
+            },
+            {
+              "label": "B",
+              "text": "1:4"
+            },
+            {
+              "label": "C",
+              "text": "1:6"
+            },
+            {
+              "label": "D",
+              "text": "1:8"
+            }
+          ],
+          "answer": "C",
+          "explanation": "V锥=1/3πr²·h锥=10。h锥=2h柱，r锥:r柱=1:2。V柱=π(2r)²·h柱=4πr²h柱。由V锥=10得2/3πr²h柱=10，πr²h柱=15。V柱=4×15=60。V锥:V柱=10:60=1:6。"
+        },
+        {
+          "id": "q21",
+          "type": "solve",
+          "score": 10,
+          "reviewable": true,
+          "question": "21. 计算下面各题。<br>(1) 108−972÷54<br>(2) 2.5×（9.8−1.6）÷5",
+          "blanks": [
+            {
+              "answer": "90",
+              "size": 5
+            },
+            {
+              "answer": "4.1",
+              "size": 5
+            }
+          ],
+          "explanation": "(1) 108−972÷54=108−18=90。(2) 2.5×(9.8−1.6)÷5=2.5×8.2÷5=20.5÷5=4.1。"
+        },
+        {
+          "id": "q22",
+          "type": "open",
+          "score": 10,
+          "html": true,
+          "question": "22. 如图，每个小方格的边长表示1厘米。<br><img src=\"exams/2025丰台六下期末/media/q22.png\" style=\"max-width:500px\"><br>（1）三角形ABC，顶点C的位置是（1，5）。先画出三角形ABC，再画出把它按2:1放大后的三角形A'B'C'。<br>（2）以B'为圆心，在三角形A'B'C'内，画出一个最大的扇形。<br>（3）画出的扇形面积是 ______ 平方厘米。",
+          "explanation": "（1）先确定A、B位置画出三角形ABC，将各边放大2倍得A'B'C'。<br>（2）以B'为圆心，B'到对边垂线段长为半径画扇形。<br>（3）扇形面积需根据图中尺寸计算，约3.14平方厘米。"
+        },
+        {
+          "id": "q23",
+          "type": "open",
+          "score": 6,
+          "question": "23. 马拉松是一项长跑比赛项目。2023年我国共举办699场马拉松，总参赛约605万人次；2024年我国共举办671场马拉松，总参赛约656万人次。请你结合2023年和2024年的统计数据，提出一个百分数问题并列式。\n问题：\n列式：",
+          "explanation": "示例：2024年总参赛人次比2023年增加了百分之几？列式：(656−605)÷605×100%≈8.4%。答案不唯一，合理即可。"
+        },
+        {
+          "id": "q24",
+          "type": "solve",
+          "score": 5,
+          "reviewable": true,
+          "question": "24. 研究表明，眨眼有利于消除眼睛疲劳。据统计，人在正常状态下一般每分钟眨眼20次，看书时每分钟眨眼15次，玩电脑游戏时眨眼次数比正常状态减少60%。照这样计算，玩电脑游戏时每分钟眨眼多少次？",
+          "blanks": [
+            {
+              "answer": "8",
+              "size": 3,
+              "suffix": " 次"
+            }
+          ],
+          "explanation": "正常眨眼20次/分，减少60%，即眨眼次数=20×(1−60%)=20×0.4=8次。"
+        },
+        {
+          "id": "q25",
+          "type": "solve",
+          "score": 5,
+          "reviewable": true,
+          "html": true,
+          "question": "25. 研究表明，单肩包的最佳背带总长度与身高的比为2:3。王阿姨臂展长160厘米，她的臂展长是身高的 ______ 。<br><img src=\"exams/2025丰台六下期末/media/q25-frac.png\" style=\"max-width:200px\"><br>王阿姨准备背一个单肩包上班，她把背带总长度调整到多少厘米最符合此研究的最佳标准？",
+          "blanks": [
+            {
+              "answer": "120",
+              "size": 5,
+              "suffix": " 厘米"
+            }
+          ],
+          "explanation": "根据图中分数：臂展=身高的8/9，身高=160÷(8/9)=180厘米。背带:身高=2:3，背带=180×2/3=120厘米。"
+        },
+        {
+          "id": "q26",
+          "type": "solve",
+          "score": 9,
+          "html": true,
+          "reviewable": true,
+          "question": "26. 为了形象直观地说明\"木桶效应\"蕴含的道理，老师特意准备了一只木桶，小明从木桶外部测量的数据如图1所示。<br><img src=\"exams/2025丰台六下期末/media/q26.png\" style=\"max-width:500px\"><br>① 如果从木桶的里面测量，底面的直径是多少厘米？<br>② 至少需要多少平方厘米的薄铁皮？（箍1圈铁箍，接头处、铁皮厚度都忽略不计）<br>③ 把这个木桶斜放比平放最多能多接多少水？",
+          "blanks": [
+            {
+              "answer": "",
+              "size": 6,
+              "suffix": " (①)"
+            },
+            {
+              "answer": "",
+              "size": 6,
+              "suffix": " (②)"
+            },
+            {
+              "answer": "",
+              "size": 6,
+              "suffix": " (③)"
+            }
+          ],
+          "explanation": "需根据图中标注的尺寸计算：①内径=外径−2×板厚；②铁皮面积=π×内径；③斜放以最短木板高度为限计算容积差。"
+        },
+        {
+          "id": "q27",
+          "type": "open",
+          "score": 6,
+          "html": true,
+          "question": "27. 某校举办了\"丰彩·数学\"展示活动。高年级同学参与作品数量情况如下表。<br><table><tr><th></th><th>创编真实问题</th><th>讲述数学故事</th><th>研制学习手册</th><th>编排数学话剧</th><th>合计</th></tr><tr><td>五年级</td><td>15</td><td>15</td><td>12</td><td>8</td><td>50</td></tr><tr><td>六年级</td><td>7</td><td>18</td><td>10</td><td>5</td><td>40</td></tr></table><img src=\"exams/2025丰台六下期末/media/q27.png\" style=\"max-width:500px\"><br>（1）请你根据表中数据完成统计图。<br>（2）对比五六年级数据，你有什么发现，并说明理由。",
+          "explanation": "（1）根据表格数据绘制复式条形统计图。<br>（2）示例发现：五年级在创编真实问题方面更突出（15＞7），六年级在讲述数学故事方面更强（18＞15）。合计参与人数五年级（50）多于六年级（40）。"
+        }
+      ]
     }
   ]
 }
