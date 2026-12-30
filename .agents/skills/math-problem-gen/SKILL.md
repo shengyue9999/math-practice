@@ -43,7 +43,7 @@ allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebSearch]
 ```
 1. ~/Downloads/math-exams/ 中是否有新试卷文件
    → 对比 problems.json 中已有的 exam ID，找出新增文件
-   → 如有新试卷，提醒用户需要先炼化（见 CLAUDE.md 方案 A/B/C）
+   → 如有新试卷，提醒用户需要先炼化（见 AGENTS.md 方案 A/B/C）
    
 2. teacher-notes.md 是否有更新
    → 读取最新内容，关注新增的易错点和注意事项

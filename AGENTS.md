@@ -6,7 +6,7 @@
 
 ## Skills
 
-本项目包含一个自定义出题 Skill：`.claude/skills/math-problem-gen/SKILL.md`
+本项目包含一个自定义出题 Skill：`.agents/skills/math-problem-gen/SKILL.md`
 
 当用户提到「出题」「生成题目」「组卷」「针对性练习」时，使用此 Skill。
 Skill 会：扫描增量输入 → 参考知识体系 → 生成新题 → 独立验算 → 输出 JSON。
